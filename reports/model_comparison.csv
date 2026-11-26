@@ -1,0 +1,3 @@
+model,validation_average_precision
+Logistic Regression,0.28202005868755975
+Random Forest,0.21741282251388008

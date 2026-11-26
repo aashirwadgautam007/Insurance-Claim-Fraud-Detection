@@ -1,0 +1,60 @@
+{
+  "project_name": "Insurance Claim Fraud Detection",
+  "dataset_type": "synthetic educational/demo data",
+  "target_column": "fraud_reported",
+  "positive_class": "1 = fraud-labelled claim",
+  "selected_model": "Logistic Regression",
+  "decision_threshold": 0.6293879262334134,
+  "feature_columns": [
+    "age",
+    "gender",
+    "policy_type",
+    "vehicle_age",
+    "accident_severity",
+    "incident_hour",
+    "claim_amount",
+    "annual_premium",
+    "days_to_report",
+    "police_report",
+    "witness_present",
+    "previous_claims",
+    "customer_tenure_years",
+    "address_change_6m",
+    "vehicle_ownership",
+    "claim_channel"
+  ],
+  "training_rows": 4800,
+  "test_rows": 1200,
+  "fraud_rate_percent": 12.0,
+  "validation_model_comparison": [
+    {
+      "model": "Logistic Regression",
+      "validation_average_precision": 0.28202005868755975
+    },
+    {
+      "model": "Random Forest",
+      "validation_average_precision": 0.21741282251388008
+    }
+  ],
+  "test_metrics": {
+    "threshold": 0.6294,
+    "accuracy": 0.8192,
+    "balanced_accuracy": 0.6783,
+    "precision": 0.3302,
+    "recall": 0.4931,
+    "f1_score": 0.3955,
+    "roc_auc": 0.7666,
+    "average_precision": 0.391,
+    "confusion_matrix": [
+      [
+        912,
+        144
+      ],
+      [
+        73,
+        71
+      ]
+    ]
+  },
+  "warning": "A model score is a screening signal, not proof of fraud or an automatic basis for claim denial."
+}

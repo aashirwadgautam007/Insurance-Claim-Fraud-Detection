@@ -1,0 +1,20 @@
+{
+  "threshold": 0.6294,
+  "accuracy": 0.8192,
+  "balanced_accuracy": 0.6783,
+  "precision": 0.3302,
+  "recall": 0.4931,
+  "f1_score": 0.3955,
+  "roc_auc": 0.7666,
+  "average_precision": 0.391,
+  "confusion_matrix": [
+    [
+      912,
+      144
+    ],
+    [
+      73,
+      71
+    ]
+  ]
+}
